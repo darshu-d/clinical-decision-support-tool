@@ -1,0 +1,301 @@
+patient_id,age,hiv_or_symptoms,tb_history,igra,cxr,sputum,path,next_test,conclusion,tests_used
+P0001,13.9,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0002,7.9,1,0,positive,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0003,15.5,0,0,positive,normal,negative,No risk factors,,No further testing,cxr
+P0004,12.6,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0005,1.7,0,0,negative,abnormal,negative,No risk factors,,No further testing: history and physical exam only,
+P0006,17.6,0,0,negative,abnormal,negative,No risk factors,,No further testing,"cxr, sputum"
+P0007,13.7,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0008,14.1,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0009,2.3,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0010,8.1,1,0,positive,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0011,6.7,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0012,16.7,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0013,11.6,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0014,14.8,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0015,8.0,0,0,negative,,negative,No risk factors,,No further testing,igra
+P0016,4.1,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0017,10.0,0,0,positive,normal,negative,No risk factors,,No further testing,"igra, cxr"
+P0018,1.1,0,0,negative,,negative,No risk factors,,No further testing: history and physical exam only,
+P0019,14.9,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0020,11.4,0,1,negative,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0021,13.6,0,0,positive,abnormal,positive,No risk factors,,"Class A TB: drug susceptibility test, then directly observed therapy","igra, cxr, sputum"
+P0022,6.4,0,0,negative,,negative,No risk factors,,No further testing,igra
+P0023,17.5,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0024,16.1,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0025,14.0,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0026,3.5,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0027,8.4,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0028,0.8,0,0,negative,normal,negative,No risk factors,,No further testing: history and physical exam only,
+P0029,2.8,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0030,12.3,0,0,negative,,negative,No risk factors,,No further testing,igra
+P0031,13.4,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0032,17.4,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0033,5.9,0,1,negative,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0034,6.7,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0035,8.5,1,0,negative,abnormal,positive,HIV or TB symptoms,,"Class A TB: drug susceptibility test, then directly observed therapy","igra, cxr, sputum"
+P0036,3.4,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0037,2.3,1,0,,abnormal,negative,HIV or TB symptoms,igra,Pending,igra
+P0038,8.6,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0039,4.1,1,0,negative,abnormal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0040,12.1,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0041,7.9,1,0,,normal,negative,HIV or TB symptoms,igra,Pending,igra
+P0042,15.0,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0043,12.6,0,1,positive,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0044,5.6,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0045,15.0,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0046,14.5,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0047,7.0,0,1,negative,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0048,5.2,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0049,12.3,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0050,2.5,1,0,positive,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0051,3.6,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0052,0.1,1,0,positive,,negative,HIV or TB symptoms,cxr,Pending,"igra, cxr"
+P0053,14.2,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0054,12.0,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0055,12.7,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0056,14.1,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0057,8.3,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0058,10.2,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0059,2.5,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0060,2.1,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0061,12.0,0,0,negative,abnormal,negative,No risk factors,,No further testing,igra
+P0062,8.5,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0063,10.2,1,0,positive,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0064,13.8,1,0,positive,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0065,11.4,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0066,10.0,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0067,10.1,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0068,5.5,0,0,negative,normal,positive,No risk factors,,No further testing,igra
+P0069,0.6,0,0,negative,normal,negative,No risk factors,,No further testing: history and physical exam only,
+P0070,7.9,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0071,3.9,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0072,7.4,0,0,positive,normal,negative,No risk factors,,No further testing,"igra, cxr"
+P0073,15.4,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0074,4.2,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0075,1.0,1,0,positive,abnormal,positive,HIV or TB symptoms,,"Class A TB: drug susceptibility test, then directly observed therapy","igra, cxr, sputum"
+P0076,5.1,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0077,5.3,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0078,11.9,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0079,10.0,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0080,14.1,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0081,12.0,0,1,negative,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0082,7.3,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0083,14.7,0,1,negative,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0084,3.0,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0085,0.4,0,0,negative,normal,negative,No risk factors,,No further testing: history and physical exam only,
+P0086,1.6,0,0,negative,normal,negative,No risk factors,,No further testing: history and physical exam only,
+P0087,13.0,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0088,8.3,0,0,positive,normal,negative,No risk factors,,No further testing,"igra, cxr"
+P0089,2.9,1,0,positive,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0090,9.0,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0091,2.7,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0092,12.5,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0093,8.0,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0094,6.9,0,0,,normal,negative,No risk factors,igra,Pending,igra
+P0095,5.4,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0096,11.3,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0097,6.5,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0098,1.6,0,0,positive,abnormal,positive,No risk factors,,No further testing: history and physical exam only,
+P0099,2.1,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0100,17.3,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0101,16.4,0,0,positive,abnormal,,No risk factors,sputum,Pending,"cxr, sputum"
+P0102,12.6,0,0,,normal,negative,No risk factors,igra,Pending,igra
+P0103,4.8,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0104,17.4,1,0,positive,abnormal,negative,HIV or TB symptoms,,No further testing,"cxr, sputum"
+P0105,14.0,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0106,12.9,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0107,8.1,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0108,4.9,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0109,1.7,1,0,negative,abnormal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0110,16.2,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0111,8.2,0,0,,normal,negative,No risk factors,igra,Pending,igra
+P0112,3.6,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0113,5.5,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0114,10.4,0,0,negative,abnormal,negative,No risk factors,,No further testing,igra
+P0115,3.2,1,0,positive,abnormal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0116,15.4,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0117,13.7,1,0,negative,normal,positive,HIV or TB symptoms,,"Class A TB: drug susceptibility test, then directly observed therapy","igra, cxr, sputum"
+P0118,13.0,0,0,negative,abnormal,negative,No risk factors,,No further testing,igra
+P0119,7.8,0,0,positive,normal,negative,No risk factors,,No further testing,"igra, cxr"
+P0120,11.3,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0121,10.5,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0122,11.7,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0123,1.5,1,0,negative,abnormal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0124,7.5,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0125,0.7,0,0,negative,normal,negative,No risk factors,,No further testing: history and physical exam only,
+P0126,8.9,0,1,positive,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0127,5.9,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0128,2.6,0,1,negative,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0129,1.9,1,0,,,positive,HIV or TB symptoms,igra,Pending,igra
+P0130,10.6,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0131,3.1,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0132,16.7,0,1,negative,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0133,10.5,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0134,6.2,0,0,negative,normal,,No risk factors,,No further testing,igra
+P0135,10.6,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0136,0.4,0,0,negative,normal,negative,No risk factors,,No further testing: history and physical exam only,
+P0137,17.3,1,0,positive,abnormal,negative,HIV or TB symptoms,,No further testing,"cxr, sputum"
+P0138,8.7,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0139,14.1,0,0,negative,normal,,No risk factors,,No further testing,igra
+P0140,1.5,0,0,negative,normal,negative,No risk factors,,No further testing: history and physical exam only,
+P0141,8.8,0,1,positive,abnormal,negative,Personal history of TB,,No further testing,"igra, cxr, sputum"
+P0142,8.8,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0143,16.9,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0144,10.3,0,1,negative,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0145,8.5,0,0,positive,normal,negative,No risk factors,,No further testing,"igra, cxr"
+P0146,4.8,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0147,6.0,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0148,9.4,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0149,7.9,1,0,,normal,negative,HIV or TB symptoms,igra,Pending,igra
+P0150,0.4,0,0,negative,normal,negative,No risk factors,,No further testing: history and physical exam only,
+P0151,14.9,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0152,16.1,0,0,,normal,negative,No risk factors,,No further testing,cxr
+P0153,2.5,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0154,10.0,1,0,positive,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0155,2.0,1,0,positive,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0156,12.1,0,0,negative,abnormal,negative,No risk factors,,No further testing,igra
+P0157,5.1,0,0,negative,normal,,No risk factors,,No further testing,igra
+P0158,11.9,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0159,13.1,0,1,negative,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0160,13.8,0,0,negative,normal,,No risk factors,,No further testing,igra
+P0161,1.9,0,0,negative,normal,negative,No risk factors,,No further testing: history and physical exam only,
+P0162,16.5,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"cxr, sputum"
+P0163,4.1,0,1,positive,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0164,0.7,0,0,negative,abnormal,positive,No risk factors,,No further testing: history and physical exam only,
+P0165,10.0,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0166,6.7,0,1,negative,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0167,14.9,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0168,14.5,0,1,negative,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0169,5.7,1,0,positive,abnormal,positive,HIV or TB symptoms,,"Class A TB: drug susceptibility test, then directly observed therapy","igra, cxr, sputum"
+P0170,17.2,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0171,5.2,0,0,negative,normal,,No risk factors,,No further testing,igra
+P0172,9.3,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0173,4.6,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0174,16.8,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"cxr, sputum"
+P0175,3.0,0,1,negative,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0176,0.8,0,0,negative,,negative,No risk factors,,No further testing: history and physical exam only,
+P0177,7.8,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0178,17.9,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0179,16.1,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0180,13.5,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0181,16.0,0,0,negative,normal,,No risk factors,,No further testing,cxr
+P0182,16.1,0,0,negative,abnormal,negative,No risk factors,,No further testing,"cxr, sputum"
+P0183,9.3,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0184,5.7,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0185,13.9,1,0,negative,normal,,HIV or TB symptoms,sputum,Pending,"igra, cxr, sputum"
+P0186,11.9,0,0,negative,abnormal,positive,No risk factors,,No further testing,igra
+P0187,6.7,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0188,1.7,0,0,negative,normal,negative,No risk factors,,No further testing: history and physical exam only,
+P0189,13.4,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0190,4.7,0,0,negative,abnormal,negative,No risk factors,,No further testing,igra
+P0191,16.9,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0192,4.3,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0193,2.2,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0194,15.0,0,1,positive,abnormal,negative,Personal history of TB,,No further testing,"igra, cxr, sputum"
+P0195,2.8,0,1,negative,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0196,3.2,0,0,negative,,negative,No risk factors,,No further testing,igra
+P0197,10.8,0,1,positive,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0198,15.7,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0199,3.5,0,0,negative,,negative,No risk factors,,No further testing,igra
+P0200,5.6,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0201,14.0,0,0,positive,normal,negative,No risk factors,,No further testing,"igra, cxr"
+P0202,17.5,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0203,9.0,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0204,2.6,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0205,0.3,0,0,negative,normal,,No risk factors,,No further testing: history and physical exam only,
+P0206,4.1,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0207,2.4,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0208,12.2,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0209,2.2,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0210,9.1,1,0,positive,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0211,12.5,1,0,positive,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0212,10.5,0,1,negative,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0213,3.6,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0214,14.5,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0215,12.9,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0216,13.3,1,0,positive,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0217,2.4,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0218,2.2,0,0,,normal,negative,No risk factors,igra,Pending,igra
+P0219,16.7,1,0,positive,normal,negative,HIV or TB symptoms,,No further testing,"cxr, sputum"
+P0220,7.2,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0221,5.4,0,1,negative,,positive,Personal history of TB,cxr,Pending,"igra, cxr"
+P0222,8.8,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0223,11.9,1,0,,normal,negative,HIV or TB symptoms,igra,Pending,igra
+P0224,17.2,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0225,5.2,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0226,16.6,0,1,negative,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0227,0.4,0,0,negative,normal,negative,No risk factors,,No further testing: history and physical exam only,
+P0228,10.0,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0229,11.4,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0230,1.9,0,0,negative,normal,negative,No risk factors,,No further testing: history and physical exam only,
+P0231,2.5,0,0,,normal,negative,No risk factors,igra,Pending,igra
+P0232,7.5,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0233,17.4,0,0,positive,abnormal,negative,No risk factors,,No further testing,"cxr, sputum"
+P0234,10.7,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0235,16.8,1,0,negative,abnormal,negative,HIV or TB symptoms,,No further testing,"cxr, sputum"
+P0236,14.5,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0237,8.4,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0238,14.1,1,0,,normal,negative,HIV or TB symptoms,igra,Pending,igra
+P0239,0.3,1,0,positive,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0240,2.0,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0241,14.9,0,1,negative,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0242,14.3,0,0,negative,abnormal,positive,No risk factors,,No further testing,igra
+P0243,4.2,0,0,negative,normal,positive,No risk factors,,No further testing,igra
+P0244,9.6,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0245,10.9,1,0,negative,abnormal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0246,15.6,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0247,10.9,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0248,7.4,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0249,6.7,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0250,7.7,0,0,negative,,negative,No risk factors,,No further testing,igra
+P0251,11.7,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0252,15.6,1,0,,normal,negative,HIV or TB symptoms,,No further testing,"cxr, sputum"
+P0253,8.2,0,0,positive,normal,negative,No risk factors,,No further testing,"igra, cxr"
+P0254,4.5,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0255,4.3,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0256,13.4,0,0,positive,abnormal,negative,No risk factors,,No further testing,"igra, cxr, sputum"
+P0257,14.7,0,0,positive,abnormal,positive,No risk factors,,"Class A TB: drug susceptibility test, then directly observed therapy","igra, cxr, sputum"
+P0258,1.9,0,0,positive,normal,negative,No risk factors,,No further testing: history and physical exam only,
+P0259,1.2,0,0,negative,normal,negative,No risk factors,,No further testing: history and physical exam only,
+P0260,10.7,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0261,2.6,1,0,positive,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0262,14.8,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0263,5.6,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0264,2.6,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0265,16.6,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0266,3.0,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0267,5.1,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0268,2.8,1,0,negative,abnormal,positive,HIV or TB symptoms,,"Class A TB: drug susceptibility test, then directly observed therapy","igra, cxr, sputum"
+P0269,2.1,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0270,0.4,0,0,positive,abnormal,negative,No risk factors,,No further testing: history and physical exam only,
+P0271,1.0,0,0,negative,normal,negative,No risk factors,,No further testing: history and physical exam only,
+P0272,3.1,0,1,negative,normal,negative,Personal history of TB,,No further testing,"igra, cxr"
+P0273,1.0,0,0,negative,normal,negative,No risk factors,,No further testing: history and physical exam only,
+P0274,10.6,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0275,12.3,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0276,7.1,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0277,5.7,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0278,9.1,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0279,15.8,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0280,15.3,0,0,,normal,negative,No risk factors,,No further testing,cxr
+P0281,0.8,0,0,negative,normal,negative,No risk factors,,No further testing: history and physical exam only,
+P0282,3.3,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0283,4.3,1,0,positive,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0284,4.5,0,0,negative,,negative,No risk factors,,No further testing,igra
+P0285,10.3,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0286,7.5,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0287,0.9,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0288,6.7,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0289,9.4,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0290,1.8,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"igra, cxr, sputum"
+P0291,15.0,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0292,0.9,0,0,negative,normal,negative,No risk factors,,No further testing: history and physical exam only,
+P0293,16.6,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0294,1.8,0,0,negative,,negative,No risk factors,,No further testing: history and physical exam only,
+P0295,15.2,1,0,negative,normal,negative,HIV or TB symptoms,,No further testing,"cxr, sputum"
+P0296,16.2,0,0,negative,normal,negative,No risk factors,,No further testing,cxr
+P0297,17.6,0,0,,normal,negative,No risk factors,,No further testing,cxr
+P0298,14.4,0,0,negative,normal,,No risk factors,,No further testing,igra
+P0299,14.0,0,0,negative,normal,negative,No risk factors,,No further testing,igra
+P0300,11.6,0,0,negative,normal,negative,No risk factors,,No further testing,igra
